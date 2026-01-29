@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "when": { "event": "presence.enter", "zone": "bedroom" },
+      "do": [
+        { "device_id": "tcl_tv", "action": "power_on" }
+      ]
+    },
+
+    {
+      "when": { "event": "presence.leave", "zone": "bedroom" },
+      "cooldown_s": 15,
+      "do": [
+        { "device_id": "laptop_main", "action": "screen_off" },
+        { "device_id": "tcl_tv", "action": "power_off" }
+      ]
+    },
+
+    {
+      "when": { "event": "desk.sit", "zone": "desk" },
+      "cooldown_s": 10,
+      "do": [
+        { "device_id": "laptop_main", "action": "wake" }
+      ]
+    },
+
+    {
+      "when": { "event": "desk.leave", "zone": "desk" },
+      "if_state": { "zone.bedroom.occupied": false },
+      "cooldown_s": 60,
+      "do": [
+        { "device_id": "laptop_main", "action": "sleep" }
+      ]
+    }
+  ]
+}

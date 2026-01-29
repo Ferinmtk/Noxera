@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Noxera local runtime data
+modules/memory.json
+modules/state.json
+
+# Optional local config overrides
+config/presence.local.json
+config/devices.local.json
+config/rules.local.json

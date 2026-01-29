@@ -1,0 +1,6 @@
+{
+  "devices": [
+    { "id": "laptop_main", "type": "laptop", "name": "Fedora Laptop" },
+    { "id": "tcl_tv", "type": "tv_tcl", "name": "TCL TV", "host": "192.168.1.50" }
+  ]
+}

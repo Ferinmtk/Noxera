@@ -1,0 +1,14 @@
+{
+  "devices": [
+    {
+      "id": "phone_ferrin",
+      "type": "bluetooth",
+      "mac": "48:B8:A3:46:78:98",
+      "zone": "bedroom",
+      "enter_event": "presence.enter",
+      "leave_event": "presence.leave",
+      "scan_interval_s": 5,
+      "leave_after_misses": 3
+    }
+  ]
+}
